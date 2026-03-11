@@ -1,0 +1,30 @@
+[project]
+name = "debate-flask-reference"
+version = "0.1.0"
+description = "Reference Flask app demonstrating debaterhub-sdk Mode 1 and Mode 2"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "David Gonier" }]
+dependencies = [
+    "flask>=3.0.0",
+    "flask-sock>=0.7.0",
+    "flask-cors>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "debaterhub-sdk @ git+https://github.com/dgonier/debaterhub-sdk.git",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/dgonier/debate-flask-reference"
+Repository = "https://github.com/dgonier/debate-flask-reference"
+SDK = "https://github.com/dgonier/debaterhub-sdk"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
